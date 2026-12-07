@@ -1,0 +1,30 @@
+,sin.,MULTI-CI-2R,41,40,3,2,-
+,irr.,MULTI-CI-2R,48,46,4,2,-
+,sin.,MULTI-CI-DC,41,39,3,1,-
+,irr.,MULTI-CI-DC,46,48,0,2,-
+,sin.,"MULTI-CI, uncomp.",13,9,7,3,-
+,irr.,"MULTI-CI, uncomp.",16,11,6,1,-
+,sin.,MULTI-LCP,16,15,2,1,-
+,irr.,MULTI-LCP,25,21,5,1,-
+,sin.,TRACK,35,36,1,2,-
+,irr.,TRACK,42,41,1,0,-
+R1,sin.,"MULTI-CI, uncomp.",41,13,28,0,<0.001
+R1,irr.,"MULTI-CI, uncomp.",48,16,35,3,<0.001
+R2,sin.,MULTI-LCP,41,16,25,0,<0.001
+R2,irr.,MULTI-LCP,48,25,24,1,<0.001
+R3,sin.,TRACK,41,35,7,1,0.14
+R3,irr.,TRACK,48,42,9,3,0.15
+D1,sin.,"MULTI-CI, uncomp.",41,13,29,1,<0.001
+D1,irr.,"MULTI-CI, uncomp.",46,16,32,2,<0.001
+D2,sin.,MULTI-LCP,41,16,26,1,<0.001
+D2,irr.,MULTI-LCP,46,25,21,0,<0.001
+D3,sin.,TRACK,41,35,7,1,0.14
+D3,irr.,TRACK,46,42,8,4,0.39
+A1,sin.,"MULTI-CI, uncomp.",21,9,12,0,0.002
+A1,irr.,"MULTI-CI, uncomp.",17,11,6,0,0.09
+A2,sin.,MULTI-CI-DC,21,39,1,19,<0.001
+A2,irr.,MULTI-CI-DC,17,48,2,33,<0.001
+A3,sin.,"MULTI-CI, uncomp.",31,9,23,1,<0.001
+A3,irr.,"MULTI-CI, uncomp.",43,11,33,1,<0.001
+A4,sin.,MULTI-CI-DC,31,39,2,10,0.09
+A4,irr.,MULTI-CI-DC,43,48,1,6,0.12

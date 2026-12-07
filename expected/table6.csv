@@ -1,0 +1,30 @@
+R1,sin.,"MULTI-CI, uncomp.",40,9,31,0,<0.001
+R1,irr.,"MULTI-CI, uncomp.",46,11,37,2,<0.001
+R2,sin.,MULTI-LCP,40,15,26,1,<0.001
+R2,irr.,MULTI-LCP,46,21,26,1,<0.001
+R3,sin.,TRACK,40,36,5,1,0.44
+R3,irr.,TRACK,46,41,9,4,0.44
+S2,sin.,POINT-LCP,40,31,10,1,0.047
+S2,irr.,POINT-LCP,46,40,11,5,0.21
+,sin.,"MULTI-CI, paused",40,39,3,2,-
+,irr.,"MULTI-CI, paused",46,50,3,7,-
+D1,sin.,"MULTI-CI, uncomp.",39,9,30,0,<0.001
+D1,irr.,"MULTI-CI, uncomp.",48,11,39,2,<0.001
+D2,sin.,MULTI-LCP,39,15,25,1,<0.001
+D2,irr.,MULTI-LCP,48,21,27,0,<0.001
+D3,sin.,TRACK,39,36,5,2,0.45
+D3,irr.,TRACK,48,41,10,3,0.18
+M1,sin.,"MULTI-LCP, comp.",39,16,24,1,<0.001
+M1,irr.,"MULTI-LCP, comp.",48,29,20,1,<0.001
+S1,sin.,POINT-LCP,39,31,9,1,0.06
+S1,irr.,POINT-LCP,48,40,11,3,0.11
+,sin.,"MULTI-CI, paused",39,39,3,3,-
+,irr.,"MULTI-CI, paused",48,50,0,2,-
+,sin.,MULTI-CI-2R,39,40,3,4,-
+,irr.,MULTI-CI-2R,48,46,6,4,-
+,sin.,TRACK,36,36,1,1,-
+,irr.,TRACK,37,41,2,6,-
+,sin.,MULTI-LCP,16,15,6,5,-
+,irr.,MULTI-LCP,29,21,14,6,-
+,sin.,POINT-LCP,35,31,5,1,-
+,irr.,POINT-LCP,35,40,1,6,-
